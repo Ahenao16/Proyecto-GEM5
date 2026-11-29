@@ -293,3 +293,4 @@ Dentro de cada carpeta de corrida:
 - Los archivos de configuración que genera gem5 (`config.ini`, `config.json`, ...).
 
 En cada `results/eN/` también hay un archivo `.status` con el estado (`ok` o `fallo`) de cada corrida del último lanzamiento.
+El .gitignore solo deja pasar los archivos .txt y .csv, de modo que en el repositorio quedan los stats.txt y los CSV de resumen, y no el resto de archivos que genera cada corrida (run.log, configuración de gem5 y .status).
